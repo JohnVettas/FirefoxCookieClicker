@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Uncanny Cookie Clicker",
+  "name": "Firefox Cookie Clicker",
   "version": "0.6.1",
   "description": "A simple helper extension for Cookie Clicker players.",
   "icons": {
@@ -27,7 +27,7 @@
       "19": "images/icon19.png",
       "38": "images/icon38.png"
     },
-    "default_title": "Uncanny Cookie Clicker - click for details",
+    "default_title": "Firefox Cookie Clicker - click for details",
     "default_popup": "html/popup.html"
   },
   "author": "Naoto Yokoyama",
@@ -81,7 +81,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "uncanny-cookie-clicker@firefox-port",
+      "id": "firefox-cookie-clicker@firefox-port",
       "strict_min_version": "128.0",
       "data_collection_permissions": {
         "required": [

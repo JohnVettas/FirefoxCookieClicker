@@ -1,8 +1,8 @@
-# Uncanny Cookie Clicker
+# Firefox Cookie Clicker
 
-![A screenshot of Uncanny Cookie Clicker](images/screenshot-01.png)
+![A screenshot of Firefox Cookie Clicker](images/screenshot-01.png)
 
-[Uncanny Cookie Clicker][] is a [Chrome][] extension which helps you play
+[Firefox Cookie Clicker][] is a [Chrome][] extension which helps you play
 [Cookie Clicker][]. Currently supported features are:
 
 - Auto-click the big cookie at given interval
@@ -23,8 +23,8 @@ The following [versions of Cookie Clicker](https://cookieclicker.fandom.com/wiki
 - 2.048 or above
 - 2.047 (beta) or above
 
-[Uncanny Cookie Clicker]: https://chrome.google.com/webstore/detail/uncanny-cookie-clicker/mmmdenlpgbgmeofmdkhimecmkcgabgno
-    "Uncanny Cookie Clicker"
+[Firefox Cookie Clicker]: https://chrome.google.com/webstore/detail/uncanny-cookie-clicker/mmmdenlpgbgmeofmdkhimecmkcgabgno
+    "Firefox Cookie Clicker"
 
 [Chrome]: https://www.google.com/chrome
     "Chrome Browser"
@@ -53,7 +53,7 @@ Replace the add-on ID in `browser_specific_settings.gecko.id` in
 
 If the extension does nothing on the game page, open the Cookie Clicker tab,
 click the Extensions button (the puzzle piece) in the toolbar, and make sure
-Uncanny Cookie Clicker is allowed to run on the site.
+Firefox Cookie Clicker is allowed to run on the site.
 
 ## Publishing
 

@@ -1,7 +1,7 @@
 var config = function () {
 
   return {
-    extensionName: 'Uncanny Cookie Clicker',
+    extensionName: 'Firefox Cookie Clicker',
     cookieClickerUrls: [
       'http://orteil.dashnet.org/cookieclicker/',
       'http://orteil.dashnet.org/cookieclicker/beta/',
