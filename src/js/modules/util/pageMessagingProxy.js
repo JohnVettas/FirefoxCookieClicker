@@ -4,7 +4,10 @@ var pageMessagingProxy = function (window, common) {
 
   // Proxing messages from embedding page
   var proxy = function (event) {
-    chrome.runtime.sendMessage(event.data.request, function (response) {
+    // Copy the request into a plain object: in Firefox, page data seen from a
+    // content script is wrapped and may not be cloneable by sendMessage.
+    var request = JSON.parse(JSON.stringify(event.data.request));
+    chrome.runtime.sendMessage(request, function (response) {
       common.postMessage(common.FROM_EXTENSION, response);
     });
   };

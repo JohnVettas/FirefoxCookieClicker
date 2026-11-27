@@ -9,6 +9,17 @@
     "128": "images/icon128.png"
   },
   "background": {
+    "scripts": [
+      "js/lib/underscore.js",
+      "js/modules/config.js",
+      "js/modules/storage.js",
+      "js/modules/notifications.js",
+      "js/modules/backgroundHandlers.js",
+      "js/modules/util/messaging.js",
+      "js/modules/util/pageMessagingCommon.js",
+      "js/modules/util/pageMessagingClient.js",
+      "background.js"
+    ],
     "service_worker": "background.js"
   },
   "action": {
@@ -43,7 +54,11 @@
       "run_at": "document_end"
     }
   ],
-  "permissions": ["tabs", "storage", "notifications"],
+  "permissions": [
+    "tabs",
+    "storage",
+    "notifications"
+  ],
   "host_permissions": [
     "http://orteil.dashnet.org/cookieclicker/",
     "http://orteil.dashnet.org/cookieclicker/beta/",
@@ -52,11 +67,27 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["/js/*", "/html/*", "/css/*", "/images/*"],
+      "resources": [
+        "js/*",
+        "html/*",
+        "css/*",
+        "images/*"
+      ],
       "matches": [
         "http://orteil.dashnet.org/*",
         "https://orteil.dashnet.org/*"
       ]
     }
-  ]
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "uncanny-cookie-clicker@firefox-port",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
 }

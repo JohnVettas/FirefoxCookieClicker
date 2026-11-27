@@ -32,6 +32,29 @@ The following [versions of Cookie Clicker](https://cookieclicker.fandom.com/wiki
 [Cookie Clicker]: http://orteil.dashnet.org/cookieclicker/
     "Cookie Clicker"
 
+## Firefox
+
+The extension also runs in Firefox 128 or later. The same `src` directory
+works in both browsers: Chrome uses the `background.service_worker` entry,
+and Firefox uses `background.scripts` and `browser_specific_settings`.
+
+To try it without signing:
+
+1. Open `about:debugging#/runtime/this-firefox`.
+2. Click **Load Temporary Add-on...** and select `src/manifest.json`.
+3. Open [Cookie Clicker][] and click the toolbar icon.
+
+Temporary add-ons are removed when Firefox restarts. To install it for good,
+package it with Mozilla's [web-ext](https://github.com/mozilla/web-ext)
+tool (`npx web-ext build -s src`) and submit the zip to
+[addons.mozilla.org](https://addons.mozilla.org/developers/) for signing.
+Replace the add-on ID in `browser_specific_settings.gecko.id` in
+`src/manifest.json` with your own before you publish.
+
+If the extension does nothing on the game page, open the Cookie Clicker tab,
+click the Extensions button (the puzzle piece) in the toolbar, and make sure
+Uncanny Cookie Clicker is allowed to run on the site.
+
 ## Publishing
 
 Extensions must be compressed into a zip file to publish to the
